@@ -77,8 +77,7 @@ We may update this privacy policy. We will notify you of any changes by:
 ## Contact Us
 
 For privacy questions or concerns:
-- Email: privacy@yourapp.com
-- Website: https://yourapp.com/privacy
+- Email: rftbyr@icloud.com
 
 ## Compliance
 
